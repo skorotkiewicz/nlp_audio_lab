@@ -3,3 +3,6 @@ single
 study
 packs
 out
+demo_*
+my_*
+.cache_cue_track
